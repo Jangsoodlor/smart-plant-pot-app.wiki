@@ -41,7 +41,8 @@ CREATE TABLE `open-meteo`(
 );
 ```
 
-# Data Integration (for training model)
+# Data Integration
+This is to prepare data for training the prediction model. You do not need to set up this in order to run the app/API.
 ## Schema for integrated table
 ![image](https://github.com/user-attachments/assets/d8fdcb85-4510-4958-94e3-961d0ec036ea)
 ## Query for data insertion
