@@ -1,11 +1,22 @@
-Due to the sudden change of Swagger's business model that made "Generate Server" a paid functionality (with limited 14 days trial), we've decided to include the entire Flask server within our repository. This made the installation process considerably less complicated.
+# Requirements
+1. Python 3 is installed on your machine.
+1. You have a working ESP32 micro-controller board wiht ZX-SOIL sensor for data collection.
+1. You have MySQL database hosted somewhere.
+
 # Prerequisites
-- Python 3 is installed on your machine.
-- [Set up your ESP32 Data Acquisition Device](https://github.com/knilios/SmartPlantPot) to collect the plant's data.
-- Set up your Node-RED workflow.
-- [Set up your database](https://github.com/Jangsoodlor/smart-plant-pot-app/wiki/Database-Schema-&-Setup).
-# Installation Steps
+## Database Setup
+1. [Set up your database](https://github.com/Jangsoodlor/smart-plant-pot-app/wiki/Database-Schema-&-Setup).
+
+## Set Up Data Collection device and Node-RED
+1. [Set up your ESP32 device with MicroPython data-collection code](https://github.com/knilios/SmartPlantPot?tab=readme-ov-file#set-up-the-esp32-device) to collect the plant's data.
+1. [Set up your Node-RED workflow](https://github.com/knilios/SmartPlantPot?tab=readme-ov-file#set-up-node-red).
+
+If you receive the code via [KU CPE's Term Project Management](https://ecourse.cpe.ku.ac.th/tpm/), the steps, as well as micropython codes and Node-RED workflow is available under `readme.md` file in the "kidbright" folder.
+
+# Set up App & APIs
 1. Clone this repository, or download it as a zip file and extract it.
+    - If you receive the code via [KU CPE's Term Project Management](https://ecourse.cpe.ku.ac.th/tpm/), the code is already included in the "app" folder.
+
 1. Go to `api` directory and copy `config.py.example` to `config.py`.
     ```bash
     cd api
